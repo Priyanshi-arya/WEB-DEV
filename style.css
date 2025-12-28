@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightgreen;
+}
+
+h1 {
+  color: blue;
+}
+section{
+    color: blueviolet;
+}
+button{
+    color: crimson;
+}
+
+p {
+  color: #666;
+}
